@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>O que é a COP30?</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Gagalin&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="overlay"></div>
+
+  <!-- Navegação -->
+  <nav>
+    <ul>
+      <li><a href="#inicio">Início</a></li>
+      <li><a href="#sobre">Sobre</a></li>
+      <li><a href="#importancia">Importância</a></li>
+      <li><a href="#brasil">Brasil</a></li>
+      <li><a href="#futuro">Futuro</a></li>
+    </ul>
+  </nav>
+
+  <!-- Cabeçalho -->
+  <header id="inicio">
+    <div class="container">
+      <h1>O QUE É A COP30?</h1>
+      <p class="subtitulo">(30ª Conferência das Partes da ONU sobre Mudança Climática)</p>
+      <a href="#sobre" class="botao">Saiba mais 🌎</a>
+    </div>
+  </header>
+
+  <!-- Conteúdo principal -->
+  <main>
+    <section id="sobre" class="conteudo fade-in">
+      <h2>🌱 Entendendo a COP30</h2>
+      <p>
+        A <strong>COP30</strong> é a 30ª Conferência das Partes da Convenção-Quadro das Nações Unidas sobre Mudança do Clima (UNFCCC). 
+        Esse encontro reúne líderes mundiais, cientistas, ativistas e representantes da sociedade civil para debater ações 
+        que buscam conter o avanço das mudanças climáticas.
+      </p>
+      <p>
+        Em <strong>2025</strong>, o evento será sediado em <strong>Belém (PA)</strong>, no coração da Amazônia — um local simbólico 
+        que representa a urgência em proteger os biomas e repensar a forma como lidamos com o meio ambiente.
+      </p>
+    </section>
+
+    <section id="importancia" class="conteudo fade-in">
+      <h2>💧 Por que a COP é importante?</h2>
+      <ul>
+        <li>Define metas para redução de gases de efeito estufa.</li>
+        <li>Cria compromissos globais, como o Acordo de Paris.</li>
+        <li>Promove investimento em energia limpa e sustentável.</li>
+        <li>Incentiva a proteção de florestas e ecossistemas.</li>
+      </ul>
+    </section>
+
+    <section id="brasil" class="conteudo fade-in">
+      <h2>🇧🇷 O papel do Brasil</h2>
+      <p>
+        O Brasil é uma potência ambiental, abrigando a maior floresta tropical do planeta. Durante a COP30, 
+        o país terá a oportunidade de apresentar soluções sustentáveis e políticas públicas para conciliar 
+        crescimento econômico com preservação ambiental.
+      </p>
+    </section>
+
+    <section id="futuro" class="conteudo destaque fade-in">
+      <h2>🌍 O Futuro que Queremos</h2>
+      <p>
+        A COP30 é mais que um evento — é um chamado para a ação. Proteger o planeta depende de cada decisão, 
+        cada política e cada gesto de cuidado com a Terra. O futuro é verde, e começa agora.
+      </p>
+      <a href="#inicio" class="botao">Voltar ao topo ⬆️</a>
+    </section>
+  </main>
+
+  <footer>
+    <p>🌿 Blog educativo sobre a COP30 — Produzido com base em conteúdos da ONU e do Ministério do Meio Ambiente.</p>
+  </footer>
+
+  <script>
+    // Efeito de aparecimento suave ao rolar
+    const faders = document.querySelectorAll('.fade-in');
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) entry.target.classList.add('visible');
+      });
+    });
+    faders.forEach(fade => observer.observe(fade));
+  </script>
+</body>
+</html>
